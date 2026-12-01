@@ -1,2 +1,2 @@
 # kali-linux-on-cardputer-zero
-A kali linux system for m5stack cardputer zero , it use the official applaunch . note :  boot may be slow
+Handheld penetration testing custom Kali image, pre‑integrated AppLaunch. Retains the complete original Kali toolchain, tuned for portable hacking rigs. Please note the first boot will take a while, this is expected behavior
