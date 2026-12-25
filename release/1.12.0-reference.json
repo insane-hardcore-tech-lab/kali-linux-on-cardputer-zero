@@ -1,0 +1,27 @@
+{
+  "version": "1.12.0",
+  "archive_bytes": 1909339708,
+  "archive_sha256": "34c966c6474eebb1e326f7b39f40b3307cf898ebbf95b3e52416a21e621caefb",
+  "image_bytes": 9946791936,
+  "image_sha256": "b85bee3c5f7972f5696af792cbd28c04e6b21cace785688ce9d85ab2047ac59d",
+  "under_2GB": true,
+  "full_decompression_verified": true,
+  "arm_userland_tests": 105,
+  "test_counts": {
+    "firstboot-shortcuts": 12,
+    "input-groups": 9,
+    "network-core": 13,
+    "network-fixes": 7,
+    "network-home": 8,
+    "power-boot": 6,
+    "progress": 5,
+    "screen-lock": 9,
+    "shell-core": 19,
+    "ux-wifi": 12,
+    "wifi-connect": 5
+  },
+  "native_nm_profile_and_restart_tests_passed": true,
+  "physical_access_point_authentication_tested": false,
+  "kernel_drivers_boot_and_packages_unchanged": true,
+  "source_sha256": "0390d888b481700f0334115e2481e42696e23aac2aed7f367cc10e4f694a4023"
+}
