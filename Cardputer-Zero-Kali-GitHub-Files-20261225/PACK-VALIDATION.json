@@ -1,0 +1,11 @@
+{
+  "local_markdown_targets_checked": 29,
+  "checksum_utility_tests": [
+    "matching file",
+    "mismatch returns failure",
+    "path traversal refused"
+  ],
+  "readme_replaced": false,
+  "system_modified": false,
+  "hardware_tested_by_this_pack": false
+}
